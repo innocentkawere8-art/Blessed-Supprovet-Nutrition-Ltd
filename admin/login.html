@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Secure administrator sign-in for Blessed Supprovet Nutrition Limited.">
+  <title>Admin Sign In | Blessed Supprovet</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/login.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <a class="login-brand" href="../index.html" aria-label="Return to Blessed Supprovet website">
+      <img src="../assets/images/logo-blessed-supprovet.jpg" alt="Blessed Supprovet Nutrition Limited logo">
+    </a>
+    <section class="login-card" aria-labelledby="loginTitle">
+      <p class="eyebrow">PRIVATE ADMINISTRATION</p>
+      <h1 id="loginTitle">Welcome back.</h1>
+      <p class="muted">Sign in to review customer enquiries and quotation requests.</p>
+      <form id="loginForm">
+        <label for="email">Administrator email</label>
+        <input id="email" name="email" type="email" autocomplete="username" maxlength="160" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+        <button class="primary-button" type="submit">Sign in securely</button>
+        <p id="loginMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+      <div class="security-note"><span aria-hidden="true">●</span> Protected administrator area · Scrypt password hashing</div>
+    </section>
+    <a class="back-link" href="../index.html">← Back to the public website</a>
+  </main>
+</body>
+</html>

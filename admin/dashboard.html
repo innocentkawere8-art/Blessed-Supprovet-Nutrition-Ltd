@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private customer enquiry workspace for Blessed Supprovet Nutrition Limited administrators.">
+  <title>Enquiry Workspace | Blessed Supprovet</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <header class="admin-header">
+    <a class="admin-brand" href="../index.html">
+      <img src="../assets/images/logo-blessed-supprovet.jpg" alt="Blessed Supprovet logo">
+      <span><strong>Blessed Supprovet</strong><small>ADMIN WORKSPACE</small></span>
+    </a>
+    <div class="admin-header-actions">
+      <span class="signed-in-label">Signed in as <strong id="adminEmail">Loading…</strong></span>
+      <button id="logoutButton" class="quiet-button" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="welcome-row">
+      <div>
+        <p class="eyebrow">CUSTOMER RELATIONSHIPS</p>
+        <h1>Enquiry workspace</h1>
+        <p class="muted">A private place to review product questions, quotation requests and partnership enquiries.</p>
+      </div>
+      <button id="refreshButton" class="secondary-button" type="button">↻ Refresh inbox</button>
+    </section>
+
+    <section class="stats-grid" aria-label="Enquiry summary">
+      <article class="stat-card"><span>Total enquiries</span><strong id="totalCount">—</strong><small>All recorded requests</small></article>
+      <article class="stat-card stat-new"><span>New</span><strong id="newCount">—</strong><small>Awaiting review</small></article>
+      <article class="stat-card stat-progress"><span>In progress</span><strong id="progressCount">—</strong><small>Being handled</small></article>
+      <article class="stat-card stat-resolved"><span>Resolved</span><strong id="resolvedCount">—</strong><small>Marked complete</small></article>
+    </section>
+
+    <section class="inbox-panel" aria-labelledby="inboxTitle">
+      <div class="panel-heading">
+        <div><p class="eyebrow">CUSTOMER INBOX</p><h2 id="inboxTitle">Recent enquiries</h2></div>
+        <label class="filter-label" for="statusFilter">Show
+          <select id="statusFilter">
+            <option value="all">All enquiries</option>
+            <option value="new">New</option>
+            <option value="in_progress">In progress</option>
+            <option value="resolved">Resolved</option>
+          </select>
+        </label>
+      </div>
+      <p id="dashboardMessage" class="dashboard-message" role="status" aria-live="polite"></p>
+      <div id="enquiryList" class="enquiry-list" aria-live="polite">
+        <div class="empty-state">Loading enquiries…</div>
+      </div>
+      <p class="list-footnote">Showing the latest 50 enquiries for the selected status. Customer details are only available after administrator sign-in.</p>
+    </section>
+
+    <section class="security-panel" aria-labelledby="securityTitle">
+      <div><p class="eyebrow">ACCOUNT SECURITY</p><h2 id="securityTitle">Change your password</h2><p class="muted">Use a unique password with at least 14 characters. You will need to sign in again after changing it.</p></div>
+      <form id="passwordForm" class="password-form">
+        <label for="currentPassword">Current password</label>
+        <input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" maxlength="128" required>
+        <label for="newPassword">New password</label>
+        <input id="newPassword" name="newPassword" type="password" autocomplete="new-password" minlength="14" maxlength="128" required>
+        <label for="confirmPassword">Confirm new password</label>
+        <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="14" maxlength="128" required>
+        <button class="secondary-button" type="submit">Update password</button>
+        <p id="passwordMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <p class="admin-footer-note">Blessed Supprovet Nutrition Limited · Private administrator area · Do not share your sign-in details.</p>
+  </main>
+</body>
+</html>
